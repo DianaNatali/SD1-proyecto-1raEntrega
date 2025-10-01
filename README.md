@@ -1,1 +1,16 @@
-# SD1-proyecto-1raEntrega
+# Proyecto 1ra Entrega
+
+
+## Integrantes
+
+
+## Justificación
+
+
+## Arquitectura
+
+
+## Especificaciones de los periféricos
+
+
+## Referencias
